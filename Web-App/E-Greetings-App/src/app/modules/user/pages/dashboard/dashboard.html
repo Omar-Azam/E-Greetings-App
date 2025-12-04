@@ -1,0 +1,167 @@
+<div class="user-dashboard pt-5 mt-5">
+    <div class="container py-5">
+        <div class="row mb-4">
+            <div class="col-12">
+                <h2 class="fw-bold">Welcome back, John!</h2>
+                <p class="text-muted">Here's what's happening with your greetings.</p>
+            </div>
+        </div>
+
+        <!-- Stats Cards -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm glass-card h-100">
+                    <div class="card-body p-4 d-flex align-items-center">
+                        <div class="icon-wrapper bg-primary-soft text-primary rounded-circle p-3 me-3">
+                            <i class="bi bi-send fs-4"></i>
+                        </div>
+                        <div>
+                            <h6 class="text-muted text-uppercase small fw-bold mb-1">Cards Sent</h6>
+                            <h3 class="fw-bold mb-0">24</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm glass-card h-100">
+                    <div class="card-body p-4 d-flex align-items-center">
+                        <div class="icon-wrapper bg-success-soft text-success rounded-circle p-3 me-3">
+                            <i class="bi bi-check-circle fs-4"></i>
+                        </div>
+                        <div>
+                            <h6 class="text-muted text-uppercase small fw-bold mb-1">Active Plan</h6>
+                            <h3 class="fw-bold mb-0">Pro</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm glass-card h-100">
+                    <div class="card-body p-4 d-flex align-items-center">
+                        <div class="icon-wrapper bg-warning-soft text-warning rounded-circle p-3 me-3">
+                            <i class="bi bi-star fs-4"></i>
+                        </div>
+                        <div>
+                            <h6 class="text-muted text-uppercase small fw-bold mb-1">Credits Left</h6>
+                            <h3 class="fw-bold mb-0">Unlimited</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-lg glass-card">
+                    <div
+                        class="card-header bg-transparent border-0 p-4 d-flex justify-content-between align-items-center">
+                        <h5 class="fw-bold mb-0">Recent Sent Cards</h5>
+                        <a routerLink="/user/sent-cards" class="btn btn-sm btn-light rounded-pill">View All</a>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="bg-light">
+                                    <tr>
+                                        <th class="ps-4 py-3">Recipient</th>
+                                        <th class="py-3">Template</th>
+                                        <th class="py-3">Date</th>
+                                        <th class="py-3">Status</th>
+                                        <th class="pe-4 py-3 text-end">Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="ps-4">
+                                            <div class="d-flex align-items-center">
+                                                <div class="avatar bg-light rounded-circle me-2 d-flex align-items-center justify-content-center"
+                                                    style="width: 32px; height: 32px;">JD</div>
+                                                <div>
+                                                    <div class="fw-bold">Jane Doe</div>
+                                                    <div class="small text-muted">jane@example.com</div>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Happy Birthday Mom</td>
+                                        <td>Oct 24, 2024</td>
+                                        <td><span
+                                                class="badge bg-success-soft text-success rounded-pill">Delivered</span>
+                                        </td>
+                                        <td class="pe-4 text-end">
+                                            <button class="btn btn-sm btn-light rounded-circle"><i
+                                                    class="bi bi-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="ps-4">
+                                            <div class="d-flex align-items-center">
+                                                <div class="avatar bg-light rounded-circle me-2 d-flex align-items-center justify-content-center"
+                                                    style="width: 32px; height: 32px;">MS</div>
+                                                <div>
+                                                    <div class="fw-bold">Mark Smith</div>
+                                                    <div class="small text-muted">mark@example.com</div>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Wedding Invitation</td>
+                                        <td>Oct 22, 2024</td>
+                                        <td><span class="badge bg-primary-soft text-primary rounded-pill">Opened</span>
+                                        </td>
+                                        <td class="pe-4 text-end">
+                                            <button class="btn btn-sm btn-light rounded-circle"><i
+                                                    class="bi bi-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="ps-4">
+                                            <div class="d-flex align-items-center">
+                                                <div class="avatar bg-light rounded-circle me-2 d-flex align-items-center justify-content-center"
+                                                    style="width: 32px; height: 32px;">AL</div>
+                                                <div>
+                                                    <div class="fw-bold">Anna Lee</div>
+                                                    <div class="small text-muted">anna@example.com</div>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td>Get Well Soon</td>
+                                        <td>Oct 20, 2024</td>
+                                        <td><span
+                                                class="badge bg-success-soft text-success rounded-pill">Delivered</span>
+                                        </td>
+                                        <td class="pe-4 text-end">
+                                            <button class="btn btn-sm btn-light rounded-circle"><i
+                                                    class="bi bi-eye"></i></button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm glass-card h-100">
+                    <div class="card-body p-4">
+                        <h5 class="fw-bold mb-4">Quick Actions</h5>
+                        <div class="d-grid gap-3">
+                            <a routerLink="/categories"
+                                class="btn btn-primary-gradient rounded-pill py-2 shadow-sm text-start ps-4">
+                                <i class="bi bi-plus-lg me-2"></i> Create New Card
+                            </a>
+                            <a routerLink="/user/profile" class="btn btn-light rounded-pill py-2 text-start ps-4">
+                                <i class="bi bi-person me-2"></i> Edit Profile
+                            </a>
+                            <a routerLink="/user/subscription" class="btn btn-light rounded-pill py-2 text-start ps-4">
+                                <i class="bi bi-credit-card me-2"></i> Manage Subscription
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

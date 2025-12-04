@@ -1,0 +1,97 @@
+<div class="home-page">
+    <!-- Hero Section -->
+    <section class="hero-section d-flex align-items-center position-relative overflow-hidden">
+        <div class="container position-relative z-1">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h1 class="display-3 fw-bold mb-4 animate-fade-in-up">
+                        Share <span class="text-gradient">Love</span> & <br>
+                        Spread <span class="text-gradient">Joy</span>
+                    </h1>
+                    <p class="lead text-muted mb-5 animate-fade-in-up delay-1">
+                        Create personalized greeting cards for every occasion. Choose from thousands of beautiful
+                        templates and send them instantly.
+                    </p>
+                    <div class="d-flex gap-3 animate-fade-in-up delay-2">
+                        <a routerLink="/categories" class="btn btn-primary-gradient btn-lg rounded-pill px-5 shadow-lg">
+                            Browse Cards
+                        </a>
+                        <a routerLink="/subscription" class="btn btn-outline-primary btn-lg rounded-pill px-5">
+                            Subscribe
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image-wrapper animate-float">
+                        <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80"
+                            alt="Greeting Cards" class="img-fluid rounded-4 shadow-lg glass-card p-2">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Background Elements -->
+        <div class="position-absolute top-0 end-0 translate-middle-y opacity-10">
+            <svg width="600" height="600" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#667eea"
+                    d="M44.7,-76.4C58.9,-69.2,71.8,-59.1,81.6,-46.6C91.4,-34.1,98.1,-19.2,95.8,-5.3C93.5,8.6,82.2,21.5,70.6,32.3C59,43.1,47.1,51.8,34.9,59.6C22.7,67.4,10.2,74.3,-1.7,77.2C-13.6,80.1,-24.9,79,-35.6,73.5C-46.3,68,-56.4,58.1,-65.3,47.1C-74.2,36.1,-81.9,24,-83.8,11.1C-85.7,-1.8,-81.8,-15.5,-73.9,-27.1C-66,-38.7,-54.1,-48.2,-41.8,-56.1C-29.5,-64,-16.8,-70.3,-2.6,-65.8C11.6,-61.3,23.2,-46,30.5,-83.6L44.7,-76.4Z"
+                    transform="translate(100 100)" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-3">Browse by Category</h2>
+                <p class="text-muted">Find the perfect card for any occasion</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-6 col-md-4 col-lg-2" *ngFor="let cat of categories">
+                    <a routerLink="/categories"
+                        class="card h-100 border-0 shadow-sm category-card text-decoration-none text-center py-4">
+                        <div class="card-body">
+                            <div class="icon-wrapper rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                                [ngClass]="cat.color + '-soft'">
+                                <i class="bi {{cat.icon}} fs-3" [ngClass]="'text-' + cat.color.replace('bg-', '')"></i>
+                            </div>
+                            <h6 class="fw-bold text-dark mb-0">{{ cat.name }}</h6>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Templates Section -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="d-flex justify-content-between align-items-end mb-5">
+                <div>
+                    <h2 class="fw-bold mb-2">Popular Templates</h2>
+                    <p class="text-muted mb-0">Trending designs loved by our users</p>
+                </div>
+                <a routerLink="/categories" class="btn btn-link text-decoration-none fw-bold">View All <i
+                        class="bi bi-arrow-right"></i></a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" *ngFor="let template of featuredTemplates">
+                    <app-card [template]="template"></app-card>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-primary-gradient text-white position-relative overflow-hidden">
+        <div class="container py-5 text-center position-relative z-1">
+            <h2 class="display-4 fw-bold mb-4">Start Sending Smiles Today</h2>
+            <p class="lead mb-5 opacity-75">Join thousands of happy users and make someone's day special.</p>
+            <a routerLink="/register"
+                class="btn btn-light btn-lg rounded-pill px-5 fw-bold shadow-lg text-primary">Create Free Account</a>
+        </div>
+    </section>
+</div>

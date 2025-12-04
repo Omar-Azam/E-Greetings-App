@@ -1,0 +1,29 @@
+.editor-page {
+    height: 100vh;
+    overflow: hidden;
+}
+
+.upload-box {
+    cursor: pointer;
+    border-style: dashed !important;
+    transition: all 0.2s;
+
+    &:hover {
+        background-color: #e9ecef !important;
+        border-color: #667eea !important;
+    }
+}
+
+.preview-container {
+    transition: transform 0.3s ease;
+}
+
+.transform-rotate {
+    transform: rotate(-5deg);
+}
+
+.glass-bar {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}

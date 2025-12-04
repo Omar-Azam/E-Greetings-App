@@ -1,0 +1,19 @@
+.categories-page {
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+.page-link {
+    color: #4a5568;
+    background-color: transparent;
+
+    &:hover {
+        background-color: #e2e8f0;
+        color: #2d3748;
+    }
+
+    &.active {
+        background: var(--primary-gradient);
+        color: white;
+    }
+}

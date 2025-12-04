@@ -1,0 +1,75 @@
+<div class="send-page pt-5 mt-5">
+    <div class="container py-5">
+        <div class="row justify-content-center" *ngIf="!isSent">
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-lg glass-card overflow-hidden">
+                    <div class="row g-0">
+                        <div class="col-md-5 bg-light d-none d-md-flex align-items-center justify-content-center p-4">
+                            <div class="text-center">
+                                <img src="https://images.unsplash.com/photo-1499744663557-3d08dd42ce02?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80"
+                                    class="img-fluid rounded shadow-sm mb-3" alt="Card Preview">
+                                <p class="small text-muted mb-0">Your card is ready!</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-7">
+                            <div class="card-body p-5">
+                                <h3 class="fw-bold mb-4">Send Your Greeting</h3>
+
+                                <form (submit)="onSubmit($event)">
+                                    <div class="mb-3">
+                                        <label class="form-label small fw-bold text-uppercase text-muted">Recipient
+                                            Email</label>
+                                        <input type="email" class="form-control" placeholder="friend@example.com"
+                                            required>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label
+                                            class="form-label small fw-bold text-uppercase text-muted">Subject</label>
+                                        <input type="text" class="form-control" value="You've received a greeting card!"
+                                            required>
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <label class="form-label small fw-bold text-uppercase text-muted">Personal
+                                            Message (Optional)</label>
+                                        <textarea class="form-control" rows="3"
+                                            placeholder="Add a note to the email..."></textarea>
+                                    </div>
+
+                                    <div class="d-grid">
+                                        <button type="submit"
+                                            class="btn btn-primary-gradient rounded-pill py-2 fw-bold shadow-sm">
+                                            Send Card Now <i class="bi bi-send-fill ms-2"></i>
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Success State -->
+        <div class="row justify-content-center" *ngIf="isSent">
+            <div class="col-lg-6 text-center animate-fade-in-up">
+                <div class="mb-4">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-success text-white rounded-circle shadow-lg"
+                        style="width: 80px; height: 80px;">
+                        <i class="bi bi-check-lg fs-1"></i>
+                    </div>
+                </div>
+                <h2 class="fw-bold mb-3">Card Sent Successfully!</h2>
+                <p class="lead text-muted mb-5">Your greeting card has been delivered to the recipient.</p>
+
+                <div class="d-flex justify-content-center gap-3">
+                    <a routerLink="/" class="btn btn-outline-primary rounded-pill px-4">Back to Home</a>
+                    <a routerLink="/categories" class="btn btn-primary-gradient rounded-pill px-4 shadow-sm">Send
+                        Another</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

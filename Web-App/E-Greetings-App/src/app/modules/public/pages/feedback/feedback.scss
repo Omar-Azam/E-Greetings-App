@@ -1,0 +1,19 @@
+.feedback-page {
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+.rating {
+
+    input:checked~label,
+    label:hover,
+    label:hover~label {
+        color: #ffc107 !important;
+    }
+
+    label {
+        color: #e2e8f0;
+        transition: color 0.2s;
+        cursor: pointer;
+    }
+}

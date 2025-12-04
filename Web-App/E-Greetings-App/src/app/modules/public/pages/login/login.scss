@@ -1,0 +1,19 @@
+.auth-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+    padding-top: 80px;
+}
+
+.input-group-text {
+    color: #a0aec0;
+}
+
+.form-control:focus {
+    border-color: #e2e8f0;
+    box-shadow: none;
+
+    &+.input-group-text {
+        border-color: #667eea;
+        color: #667eea;
+    }
+}

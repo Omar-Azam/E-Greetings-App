@@ -1,0 +1,30 @@
+.admin-layout {
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    padding-left: 280px;
+    /* Sidebar width */
+}
+
+@media (max-width: 991.98px) {
+    .admin-layout {
+        padding-left: 0;
+    }
+
+    /* Mobile sidebar handling would go here */
+}
+
+.bg-primary-soft {
+    background-color: rgba(102, 126, 234, 0.1);
+}
+
+.bg-success-soft {
+    background-color: rgba(25, 135, 84, 0.1);
+}
+
+.bg-info-soft {
+    background-color: rgba(13, 202, 240, 0.1);
+}
+
+.bg-warning-soft {
+    background-color: rgba(255, 193, 7, 0.1);
+}

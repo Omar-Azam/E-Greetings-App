@@ -1,0 +1,29 @@
+<div class="card h-100 border-0 shadow-sm glass-card overflow-hidden template-card" *ngIf="template">
+    <div class="position-relative card-img-wrapper">
+        <img [src]="template.image" class="card-img-top" [alt]="template.title"
+            style="height: 250px; object-fit: cover;">
+        <div class="card-overlay d-flex align-items-center justify-content-center">
+            <a [routerLink]="['/template', template.id]" class="btn btn-light rounded-pill px-4 fw-bold shadow-sm">
+                <i class="bi bi-eye me-2"></i> Preview
+            </a>
+        </div>
+        <div class="position-absolute top-0 end-0 m-3">
+            <span class="badge bg-white text-primary shadow-sm rounded-pill px-3 py-2">
+                {{ template.category }}
+            </span>
+        </div>
+    </div>
+    <div class="card-body">
+        <h5 class="card-title fw-bold mb-1">{{ template.title }}</h5>
+        <p class="card-text text-muted small mb-3">{{ template.description }}</p>
+        <div class="d-flex justify-content-between align-items-center">
+            <span class="text-primary fw-bold" *ngIf="template.premium"><i class="bi bi-star-fill me-1"></i>
+                Premium</span>
+            <span class="text-success fw-bold" *ngIf="!template.premium">Free</span>
+
+            <a [routerLink]="['/editor', template.id]" class="btn btn-sm btn-primary-gradient rounded-pill px-3">
+                Personalize
+            </a>
+        </div>
+    </div>
+</div>

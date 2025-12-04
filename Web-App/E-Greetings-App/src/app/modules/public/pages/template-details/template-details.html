@@ -1,0 +1,68 @@
+<div class="details-page pt-5 mt-5">
+    <div class="container py-5">
+        <div class="row g-5">
+            <!-- Left Column: Image Preview -->
+            <div class="col-lg-7">
+                <div class="card border-0 shadow-lg glass-card overflow-hidden">
+                    <img [src]="template.image" class="img-fluid w-100" [alt]="template.title">
+                </div>
+            </div>
+
+            <!-- Right Column: Details & Actions -->
+            <div class="col-lg-5">
+                <div class="sticky-top" style="top: 100px;">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <span class="badge bg-primary-soft text-primary rounded-pill px-3 py-2">{{ template.category
+                            }}</span>
+                        <span class="badge bg-success-soft text-success rounded-pill px-3 py-2"
+                            *ngIf="!template.premium">Free</span>
+                        <span class="badge bg-warning-soft text-warning rounded-pill px-3 py-2"
+                            *ngIf="template.premium"><i class="bi bi-star-fill me-1"></i> Premium</span>
+                    </div>
+
+                    <h1 class="fw-bold mb-3">{{ template.title }}</h1>
+                    <p class="lead text-muted mb-4">{{ template.description }}</p>
+
+                    <div class="d-flex gap-2 mb-5">
+                        <span *ngFor="let tag of template.tags" class="text-muted small bg-light rounded px-2 py-1">#{{
+                            tag }}</span>
+                    </div>
+
+                    <div class="d-grid gap-3">
+                        <a [routerLink]="['/editor', template.id]"
+                            class="btn btn-primary-gradient btn-lg rounded-pill shadow-lg">
+                            <i class="bi bi-pencil-square me-2"></i> Personalize This Card
+                        </a>
+                        <button class="btn btn-outline-secondary btn-lg rounded-pill">
+                            <i class="bi bi-heart me-2"></i> Add to Favorites
+                        </button>
+                    </div>
+
+                    <div class="mt-5 pt-5 border-top">
+                        <h6 class="fw-bold mb-3">Share this template</h6>
+                        <div class="d-flex gap-3">
+                            <button class="btn btn-light rounded-circle shadow-sm" style="width: 40px; height: 40px;"><i
+                                    class="bi bi-facebook text-primary"></i></button>
+                            <button class="btn btn-light rounded-circle shadow-sm" style="width: 40px; height: 40px;"><i
+                                    class="bi bi-twitter-x"></i></button>
+                            <button class="btn btn-light rounded-circle shadow-sm" style="width: 40px; height: 40px;"><i
+                                    class="bi bi-whatsapp text-success"></i></button>
+                            <button class="btn btn-light rounded-circle shadow-sm" style="width: 40px; height: 40px;"><i
+                                    class="bi bi-link-45deg"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Templates -->
+        <div class="mt-5 pt-5">
+            <h3 class="fw-bold mb-4">You might also like</h3>
+            <div class="row g-4">
+                <div class="col-md-4" *ngFor="let rel of relatedTemplates">
+                    <app-card [template]="rel"></app-card>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
